@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CA Final Command Center</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body class="theme-dark">
+  <div id="app-shell">
+    <nav class="sidebar">
+      <div class="brand"><span class="ledger-mark">CA</span> Final Command Center</div>
+      <a class="nav-link" data-nav="dashboard" href="#/dashboard"><span class="nav-icon">◆</span> Dashboard</a>
+      <a class="nav-link" data-nav="subjects" href="#/subjects"><span class="nav-icon">§</span> Subjects</a>
+      <a class="nav-link" data-nav="log" href="#/log"><span class="nav-icon">✎</span> Study Log</a>
+      <a class="nav-link" data-nav="calendar" href="#/calendar"><span class="nav-icon">▦</span> Calendar</a>
+      <a class="nav-link" data-nav="mocks" href="#/mocks"><span class="nav-icon">✓</span> Mock Tests</a>
+      <a class="nav-link" data-nav="compare" href="#/compare"><span class="nav-icon">⚖</span> Compare</a>
+      <a class="nav-link" data-nav="analytics" href="#/analytics"><span class="nav-icon">◫</span> Analytics</a>
+      <a class="nav-link" data-nav="settings" href="#/settings"><span class="nav-icon">⚙</span> Settings</a>
+      <div class="sidebar-foot">Data source: your Excel plan + ICAI syllabus &amp; weightage.<br>Autosaves locally after every change.</div>
+    </nav>
+    <main class="main" id="app"></main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/modals.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
